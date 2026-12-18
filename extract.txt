@@ -1,0 +1,5 @@
+# Instructions for agent:
+1. Open the chart URL.
+2. Read values for all 12 dates.
+3. Publish result as a JSON object containing `assignment` and `values` mapped to whole-dollar integers.
+4. Commit `report.json`, `README.md`, and `extract.txt`.
